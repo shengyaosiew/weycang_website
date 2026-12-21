@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1e160e">
+  <title>伟康药行 | Kedai Ubat Wey Cang · Batu Pahat</title>
+  <meta name="description" content="柔佛峇株巴辖伟康药行。传统中药材、炖汤料与花草茶。查询营业时间、路线与联系方式。">
+  <meta property="og:title" content="伟康药行 | Kedai Ubat Wey Cang">
+  <meta property="og:description" content="Traditional Chinese herbs and soup blends in Batu Pahat, Johor.">
+  <meta property="og:image" content="https://shengyaosiew.github.io/weycang_website/media/balance.webp">
+  <link rel="icon" href="media/mark.svg">
+  <link rel="preload" href="media/brush.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="media/balance.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"Store",
+    "name":"Kedai Ubat Wey Cang","alternateName":"伟康药行",
+    "telephone":"+60167372516",
+    "address":{"@type":"PostalAddress","streetAddress":"53, Jalan Kundang 2, Taman Bukit Pasir","addressLocality":"Batu Pahat","addressRegion":"Johor","postalCode":"83000","addressCountry":"MY"},
+    "openingHours":["Mo-Sa 09:00-13:00","Mo-Sa 14:00-17:00","Su 09:00-12:00"]
+  }
+  </script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M3.6 17.2a10 10 0 1 1 3.6 3.4L2 22z"/><path fill="currentColor" stroke="none" d="M8 6.5c.3-.3 1.3-.4 1.6 0l1.3 3c.2.7-1.5 1.4-1.1 2.1.7 1.4 2 2.5 3.5 3 .7.3 1.3-1.7 2-1.4l2.6 1.2c.7.4.1 2.3-.8 2.8-2.4 1.5-6.3-.9-8.7-3.6C6 10.8 5.9 8.4 8 6.5Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8L7 20Z" stroke-linejoin="round" fill="currentColor"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <header>
+    <div class="bar wrap">
+      <a class="brand" href="#home"><img src="media/mark.svg" alt="" width="58" height="58"><span><b lang="zh-Hans">伟康药行</b><small>KEDAI UBAT WEY CANG</small></span></a>
+      <nav id="nav">
+        <a href="#home" data-t="home" aria-current="location">首页</a>
+        <a href="#story" data-t="story">关于伟康</a>
+        <a href="#selection" data-t="selection">药材精选</a>
+        <a href="#visit" data-t="visit">到店指南</a>
+        <a class="mobile-contact" href="https://wa.me/60167372516" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+      </nav>
+      <div class="tools">
+        <div class="languages">
+          <button id="language" aria-expanded="false" aria-controls="choices"><svg><use href="#globe"/></svg><span>中文</span><svg><use href="#down"/></svg></button>
+          <div id="choices" hidden>
+            <button lang="zh-Hans" data-lang="zh">中文</button>
+            <button lang="en" data-lang="en">English</button>
+            <button lang="ms" data-lang="ms">Bahasa Melayu</button>
+          </div>
+        </div>
+        <a href="https://wa.me/60167372516" target="_blank" rel="noopener" class="contact"><svg><use href="#wa"/></svg><span data-t="contact">联系我们</span></a>
+        <button id="menu" aria-controls="nav" aria-expanded="false" data-label="menu" aria-label="菜单"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="headline">
+      <div class="scenery" aria-hidden="true">
+        <div class="scene current"><img src="media/balance.webp" fetchpriority="high" alt=""></div>
+        <div class="scene"><img src="media/dispensing.webp" fetchpriority="low" alt=""></div>
+        <div class="scene"><img src="media/inside.webp" fetchpriority="low" alt=""></div>
+        <div class="shade"></div>
+        <canvas id="hills"></canvas>
+      </div>
+      <div class="intro wrap">
+        <div class="eyebrow"><i></i><span data-t="place">马来西亚 · 柔佛峇株巴辖</span></div>
+        <h1 id="headline"><span data-t="line1">一味本草</span><span><span data-t="line2">一脉传承</span><b lang="zh-Hans" aria-hidden="true">伟康</b></span></h1>
+        <p data-t="intro">精选道地药材，以一杆秤，守一份初心。</p>
+        <div class="actions">
+          <a class="button" href="#story"><span data-t="explore">走进伟康</span><svg><use href="#arrow"/></svg></a>
+          <button class="watch"><i><svg><use href="#play"/></svg></i><span data-t="watch">观看短片</span></button>
+        </div>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="index"><output aria-live="polite">01</output><div id="track"><i></i></div>03</div>
+        <a class="scroll" href="#story" data-label="explore" aria-label="走进伟康"><svg><use href="#down"/></svg><svg><use href="#down"/></svg></a>
+        <div class="controls">
+          <button class="prev" data-label="prev" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+          <button class="next" data-label="next" aria-label="下一张"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="story" class="paper">
+      <div class="wrap split">
+        <div class="portrait reveal">
+          <img src="media/desk.webp" loading="lazy" data-alt="deskAlt" alt="药行里坐在书桌前的老先生">
+          <img src="media/archive.webp" loading="lazy" data-alt="archiveAlt" alt="店内关于萧观星中医师的旧剪报">
+        </div>
+        <div class="copy reveal">
+          <div class="eyebrow"><i></i><span data-t="story">关于伟康</span></div>
+          <h2 data-t="storyTitle">药柜里的岁月</h2>
+          <p data-t="storyOne">在峇株巴辖的 Jalan Kundang 2，掀起竹帘，走进伟康药行。玻璃柜台后，一格格药斗上写着药名。墙上的旧剪报，记下了萧观星中医师在槟城南华医院的往事。</p>
+          <p data-t="storyTwo">如今，木柜前依然看得见熟悉的动作。拉开药斗，取出药材，轻移秤砣，等秤杆平稳了，才把每一味药材倒在纸上，仔细包好。</p>
+          <button class="watch"><i><svg><use href="#play"/></svg></i><span data-t="watch">观看短片</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="selection">
+      <div class="wrap">
+        <div class="eyebrow"><i></i><span>KEDAI UBAT WEY CANG</span></div>
+        <h2 data-t="selection">药材精选</h2>
+        <div class="collection">
+          <article class="reveal">
+            <img src="media/herbs.webp" loading="lazy" alt="">
+            <h3 data-t="herbs">传统药材</h3>
+            <p data-t="herbsText">从参须到当归，药材可按所需分量称配。欢迎带上药单，到柜台询问。</p>
+          </article>
+          <article class="reveal">
+            <img src="media/menu.webp" loading="lazy" alt="">
+            <h3 data-t="soup">家常汤料</h3>
+            <p data-t="soupText">四神汤、六味汤、花生根汤。告诉我们家里几人喝汤，店员会帮您挑选合适的分量。</p>
+          </article>
+          <article class="reveal">
+            <img src="media/tea.webp" loading="lazy" alt="">
+            <h3 data-t="tea">花茶与凉茶</h3>
+            <p data-t="teaText">从清香的菊花到八宝凉茶，想泡一杯，还是煮一壶，都可以向我们询问用量和做法。</p>
+          </article>
+        </div>
+        <a class="text-link" href="https://wa.me/60167372516" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="availability">询问药材与库存</span><svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section id="visit" class="paper">
+      <div class="wrap split">
+        <div class="copy reveal">
+          <div class="eyebrow"><i></i><span>BATU PAHAT · JOHOR</span></div>
+          <h2 data-t="visit">到店指南</h2>
+          <address>53, Jalan Kundang 2, Taman Bukit Pasir,<br>83000 Batu Pahat, Johor, Malaysia</address>
+          <dl>
+            <div><dt data-t="week">星期一至星期六</dt><dd>9:00 am – 1:00 pm<br>2:00 pm – 5:00 pm</dd></div>
+            <div><dt data-t="sunday">星期日</dt><dd>9:00 am – 12:00 pm</dd></div>
+            <div><dt data-t="phone">联系电话</dt><dd><a href="tel:+60167372516">016-737 2516</a><br><a href="tel:+60127118958">012-711 8958</a></dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kedai+Ubat+Wey+Cang+53+Jalan+Kundang+2+Batu+Pahat+Johor+Malaysia"><svg><use href="#pin"/></svg><span data-t="directions">地图导航</span></a>
+            <a class="text-link" href="https://wa.me/60167372516" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+          </div>
+        </div>
+        <img class="shop reveal" src="media/entrance.webp" loading="lazy" data-alt="storeAlt" alt="伟康药行门面与竹帘">
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="#home" class="brand"><img src="media/mark.svg" alt="" width="50" height="50"><span><b lang="zh-Hans">伟康药行</b><small>KEDAI UBAT WEY CANG</small></span></a><small>© <span id="year"></span> Kedai Ubat Wey Cang</small><a class="top" href="#home" data-label="top" aria-label="返回顶部"><svg><use href="#arrow"/></svg></a></div></footer>
+  <dialog aria-labelledby="film-title">
+    <div><span id="film-title" data-t="film">伟康药行 · 柜台日常</span><button data-label="close" aria-label="关闭" autofocus><svg><use href="#x"/></svg></button></div>
+    <video playsinline controls preload="none" poster="media/inside.webp" src="media/wey-cang.mp4"></video>
+  </dialog>
+</body>
+</html>
