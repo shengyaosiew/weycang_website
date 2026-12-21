@@ -14,4 +14,4 @@ A static, trilingual guide to the shop in Batu Pahat, Johor. The first visit ope
 
 ## Preview and deployment
 
-Run `python -m http.server 8000 --bind 127.0.0.1` in the project folder and visit [the local preview](http://127.0.0.1:8000/). No build step or package installation is required. GitHub Pages serves the root of `main` after each push.
+Run `python -m http.server 8000 --bind 127.0.0.1` in the project folder and visit [the local preview](http://127.0.0.1:8000/). No build step or package installation is required. GitHub Pages serves the root of `main` after each push...
